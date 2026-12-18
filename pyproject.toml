@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "termstill"
+version = "0.1.0"
+description = "Render terminal (ANSI) output to a PNG screenshot, like termshot"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["Pillow>=10.1"]
+
+[project.scripts]
+termstill = "termstill.cli:main"
+
+[tool.setuptools]
+packages = ["termstill"]
